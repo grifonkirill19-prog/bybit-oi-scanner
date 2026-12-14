@@ -7,7 +7,7 @@ import urllib.request
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-BASE = "https://api.bybit.com"
+BASE = "https://api.bytick.com"
 THRESHOLD = 5.0
 INTERVAL = "15min"
 
