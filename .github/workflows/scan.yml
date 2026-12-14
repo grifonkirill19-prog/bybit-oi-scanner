@@ -1,9 +1,9 @@
 name: Bybit OI Scanner
 
-on:
+'on':
+  workflow_dispatch:
   schedule:
     - cron: "*/15 * * * *"
-  workflow_dispatch:
 
 permissions:
   contents: read
